@@ -3,7 +3,7 @@
 
 package:
   name: r-ggmcmc
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: a47bf2233d53017c59693ae0bd6c42d2f280c14d88746b350048400fa177b55e
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
